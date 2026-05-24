@@ -1,0 +1,20 @@
+{
+  "portfolio": [],
+  "watchlist": [
+    "RELIANCE.NS",
+    "TCS.NS",
+    "INFY.NS"
+  ],
+  "monthly_budget": {},
+  "financial_goals": [],
+  "market_snapshots": [
+    {
+      "timestamp": "2026-05-24T09:01:15.039571",
+      "summary": "Market Data:\n\nIndian Markets:\n  NIFTY 50: 23,719.30 \u2191 +64.60 (+0.27%)\n  SENSEX: 75,415.35 \u2191 +231.99 (+0.31%)\n  USD/INR: 95.68 \u2193 -0.51 (-0.53%)\n\nGlobal Markets:\n  S&P 500: 7,473.47 \u2191 +27.75 (+0.37%)\n  NASDAQ: 26,343.97 \u2191 +50.87 (+0.19%)\n  Gold: 4,523.20 \u2193 -19.30 (-0.42%)\n\nCrypto (USD):\n  Bitcoin: $76,810.00 \u2191 +1.67% | \u20b97,350,765\n  Ethereum: $2,121.10 \u2191 +2.54% | \u20b9202,990\n  Solana: $85.76 \u2191 +1.40% | \u20b98,208"
+    },
+    {
+      "timestamp": "2026-05-24T09:01:28.244067",
+      "summary": "Market Data:\n\nIndian Markets:\n  NIFTY 50: 23,719.30 \u2191 +64.60 (+0.27%)\n  SENSEX: 75,415.35 \u2191 +231.99 (+0.31%)\n  USD/INR: 95.68 \u2193 -0.51 (-0.53%)\n\nGlobal Markets:\n  S&P 500: 7,473.47 \u2191 +27.75 (+0.37%)\n  NASDAQ: 26,343.97 \u2191 +50.87 (+0.19%)\n  Gold: 4,523.20 \u2193 -19.30 (-0.42%)\n\nCrypto (USD):\n  Bitcoin: $76,810.00 \u2191 +1.67% | \u20b97,350,765\n  Ethereum: $2,121.10 \u2191 +2.54% | \u20b9202,990\n  Solana: $85.76 \u2191 +1.40% | \u20b98,208"
+    }
+  ]
+}

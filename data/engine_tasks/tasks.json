@@ -1,0 +1,15 @@
+{
+  "tasks": [
+    {
+      "id": 1,
+      "description": "Add task: Complete the FastAPI backend for JARVIS",
+      "priority": "medium",
+      "due_date": "",
+      "created": "2026-05-24T09:14:25.045304",
+      "status": "pending"
+    }
+  ],
+  "habits": [],
+  "focus_blocks": [],
+  "completed": []
+}

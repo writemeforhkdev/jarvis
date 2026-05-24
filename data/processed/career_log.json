@@ -1,0 +1,21 @@
+{
+  "advice_history": [
+    {
+      "date": "2026-05-23T21:05:29.546974",
+      "question": "What should I learn this week to move toward MLOps?",
+      "advice_summary": "Based on the career transition roadmap for Hitesh from Application Support Engineer to AI/MLOps Engineer and considering his hands-on experience with LangGraph in developing JARVIS \u2014 a local multi-age"
+    },
+    {
+      "date": "2026-05-23T21:05:53.674085",
+      "question": "Give me a 6-month career roadmap",
+      "advice_summary": "**6-Month Career Roadmap for Hitesh to Transition from Application Support Engineer to AI/MLOps Engineer:**\n\n*Foundation (1st - 2nd Month)*  \nStart with solidifying your Python skills, focusing on int"
+    },
+    {
+      "date": "2026-05-23T21:06:19.470464",
+      "question": "Bhai, interview ke liye kaise prepare karun AI engineer role ke liye?",
+      "advice_summary": "Question: \"Can you tell us about your experience with building an ML system from scratch?\"\n\nInterviewer is testing technical knowledge & problem-solving skills in AI/MLOps domain.\n\nAnswer Framework (i"
+    }
+  ],
+  "milestones": [],
+  "skills_added": []
+}

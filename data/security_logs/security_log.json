@@ -1,0 +1,18 @@
+{
+  "scans": [
+    {
+      "timestamp": "2026-05-24T09:21:52.746899",
+      "total_processes": 523,
+      "suspicious_count": 0,
+      "alerts": []
+    },
+    {
+      "timestamp": "2026-05-24T09:22:01.661080",
+      "total_processes": 522,
+      "suspicious_count": 0,
+      "alerts": []
+    }
+  ],
+  "alerts": [],
+  "advice_given": []
+}

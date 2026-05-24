@@ -1,0 +1,29 @@
+{
+  "2026-05-23": {
+    "meals": [
+      {
+        "time": "20:51",
+        "description": "Maine aaj subah poha aur ek cup chai piya"
+      },
+      {
+        "time": "20:52",
+        "description": "What should I eat for lunch?"
+      }
+    ],
+    "water_glasses": 0,
+    "exercise": [
+      {
+        "time": "20:52",
+        "description": "I went for a 30 minute walk this morning"
+      }
+    ],
+    "mood": [
+      {
+        "time": "20:52",
+        "mood": "Feeling a bit stressed and tired today"
+      }
+    ],
+    "sleep_hours": null,
+    "notes": []
+  }
+}
